@@ -101,6 +101,30 @@ p{
     transition: height 1s ease-in-out;
 }
 
+/* Collapse state of the nav */
+.nav.collapse {
+    height: 0; /* Hide the nav */
+    overflow: hidden; /* Prevent scrollbars */
+    padding: 0; /* Remove padding when collapsed */
+}
+
+
+/* Expanded state of the nav */
+.nav:not(.collapse) {
+    height: auto; /* Adjust height based on content */
+    padding: 0 2rem; /* Restore padding when expanded */
+}
+
+/* Ensure items are hidden when nav is collapsed */
+.nav.collapse .nav-items {
+    display: none; /* Hide items when collapsed */
+}
+
+/* Ensure items are shown when nav is expanded */
+.nav:not(.collapse) .nav-items {
+    display: flex; /* Show items when expanded */
+}
+
 
 .nav .nav-menu{
     justify-content: space-between;
@@ -550,7 +574,7 @@ transition: all 1s ease;
     }
 
     .toggle-collapse{
-        display: initial;
+        display: block; /* Show toggle button on mobile screens */
     }
 
     .site-content{

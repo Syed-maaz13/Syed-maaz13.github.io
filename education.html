@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="./css/all.css">
+    
+        <!-- Owl Carousel -->
+        <link rel="stylesheet" href="./css/owl.carousel.min.css">
+        <link rel="stylesheet" href="./css/owl.theme.default.min.css">
+    
+        <!-- Animate on Scroll (AOS) Library -->
+        <link rel="stylesheet" href="./css/aos.css">
+    
+        <!-- Custom Style -->
+        <link rel="stylesheet" href="./css/Style.css">
+        <title>My Education</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #007BFF;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        section {
+            padding: 2rem 0;
+        }
+        h2 {
+            color: #007BFF;
+            border-bottom: 2px solid #007BFF;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        .education, .skills {
+            background: white;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .skills ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .skills li {
+            background: #007BFF;
+            color: white;
+            padding: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #007BFF;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-------------------------Navigation---------------------->
+
+     <div id="navbar-container"></div>
+
+    <!-------------------------Navigation--------x-------------->
+    <header>
+        <h1>My Education</h1>
+    </header>
+    <div class="container">
+        <section id="introduction">
+            <h2>Introduction</h2>
+            <p>Welcome to my education page where I share details about my academic background, skills, and experiences.</p>
+        </section>
+        
+        <section id="education-background">
+            <h2>Educational Background</h2>
+            <div class="education">
+                <div class="education-item">
+                    <h3>RV Institute of Technology & Management, Bangalore</h3>
+                    <p>B.E. in Computer Science & Engineering</p>
+                    <p>CGPA: 8.05/10</p>
+                    <ul>
+                        <li>Published Co-Author: Contributed to 2 journal papers and 2 IEEE conference papers.</li>
+                        <li>Best Project Award: Introduced an impactful AI/ML algorithm significantly reducing noise in data.</li>
+                        <li>Teaching Assistant: Provided support for Game Development and Data Structures courses.</li>
+                    </ul>
+                </div>
+            </div>            
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <ul>
+                    <li>Software Development</li>
+                    <li>Game Development</li>
+                    <li>Machine Learning</li>
+                    <li>Swimming</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="mailto:syedibrahim.maaz@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+                <input type="submit" value="Send">
+            </form>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2024 Syed Ibrahim Maaz. All rights reserved.</p>
+    </footer>
+    
+    <!--Jquery Library file-->
+    <script src="./js/Jquery3.6.0.min.js"></script>
+
+    <!--Owl Carousel js-->
+    <script src="./js/owl.carousel.min.js"></script>
+
+
+    <!-----Animate on Scroll (AOS) Library--------->
+    <script src="./js/aos.js"></script>
+
+
+    <!--Custom javascript file-->
+    <script src="./js/main.js"></script>
+
+</body>
+</html>
