@@ -2,145 +2,392 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
-        <!-- Font Awesome Icons -->
-        <link rel="stylesheet" href="./css/all.css">
-    
-        <!-- Owl Carousel -->
-        <link rel="stylesheet" href="./css/owl.carousel.min.css">
-        <link rel="stylesheet" href="./css/owl.theme.default.min.css">
-    
-        <!-- Animate on Scroll (AOS) Library -->
-        <link rel="stylesheet" href="./css/aos.css">
-    
-        <!-- Custom Style -->
-        <link rel="stylesheet" href="./css/Style.css">
-        <title>My Project & Papers</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background-color: #129c29;
-            color: white;
-            padding: 1rem 0;
-            text-align: center;
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            overflow: hidden;
-        }
-        section {
-            padding: 2rem 0;
-        }
-        h2 {
-            color: #129c29;
-            border-bottom: 2px solid #129c29;
-            display: inline-block;
-            margin-bottom: 1rem;
-        }
-        .projects, .papers {
-            background: white;
-            padding: 1rem;
-            margin-bottom: 1rem;
-            border-radius: 5px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-        .papers ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        .papers li {
-            background: #00be56;
-            color: white;
-            padding: 0.5rem;
-            margin-bottom: 0.5rem;
-            border-radius: 5px;
-        }
-        footer {
-            text-align: center;
-            padding: 1rem;
-            background: #000000;
-            color: white;
-        }
-    </style>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects &amp; Research Papers | Syed Ibrahim Maaz</title>
+    <meta name="description" content="Selected engineering projects, hackathon winners, and peer-reviewed research publications by Syed Ibrahim Maaz.">
+    <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="./css/all.css">
+    <link rel="stylesheet" href="./css/Style.css">
 </head>
 <body>
-    <!-------------------------Navigation---------------------->
+    <!-- ==================== Navigation ==================== -->
+    <header class="site-header" id="top">
+        <div class="container nav">
+            <a href="index.html" class="nav-brand" aria-label="Syed Ibrahim Maaz — Home">
+                <span class="brand-monogram" aria-hidden="true">SM</span>
+                <span>Syed Ibrahim Maaz</span>
+            </a>
 
-     <div id="navbar-container"></div>
+            <nav class="nav-menu-desktop" aria-label="Primary navigation">
+                <ul class="nav-items">
+                    <li class="nav-link"><a href="index.html">Home</a></li>
+                    <li class="nav-link"><a href="work.html">Experience</a></li>
+                    <li class="nav-link"><a href="papers.html" class="active" aria-current="page">Projects &amp; Papers</a></li>
+                    <li class="nav-link"><a href="education.html">Education &amp; Talks</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="https://www.linkedin.com/in/syed-ibrahim-maaz" target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="LinkedIn profile">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://github.com/syed-maaz13" target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="GitHub profile">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="./assets/docs/Resume_Syed_Ibrahim_Maaz.pdf" download="Resume_Syed_Ibrahim_Maaz.pdf" class="btn btn-sky btn-sm">
+                        <i class="fas fa-download" aria-hidden="true"></i> Resume
+                    </a>
+                </div>
+            </nav>
 
-    <!-------------------------Navigation--------x-------------->
-    <header>
-        <h1>My Projects & Papers</h1>
+            <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
     </header>
-    <div class="container">
-        <section id="introduction">
-            <h2>Achievements</h2>
-            <p>Welcome to my Achievements page where I share details about my Projects and Papers.</p>
-        </section>
-        
-        <section id="papers">
-            <h2>Projects</h2>
-            <p>Click the Project to see more!</p>
-            <div class="papers">
-                <ul>
-                    <li><a href="https://github.com/Syed-maaz13/SIH">3D Planetarium</a></li>
-                    <li><a href="https://github.com/Syed-maaz13/synergy.github.io">SYNERG – Energy savings and Rewards Web App</a></li>
-                    <li><a href="https://github.com/Syed-maaz13/Jugaad_Chef">Jugaad Chef</a></li>
-                </ul>
+
+    <div class="nav-backdrop" aria-hidden="true"></div>
+    <nav class="mobile-drawer" id="mobile-menu" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link">
+            <span>Home</span><i class="fas fa-chevron-right" aria-hidden="true"></i>
+        </a>
+        <a href="work.html" class="mobile-nav-link">
+            <span>Experience &amp; Skills</span><i class="fas fa-chevron-right" aria-hidden="true"></i>
+        </a>
+        <a href="papers.html" class="mobile-nav-link active" aria-current="page">
+            <span>Projects &amp; Papers</span><i class="fas fa-chevron-right" aria-hidden="true"></i>
+        </a>
+        <a href="education.html" class="mobile-nav-link">
+            <span>Education, Talks &amp; Awards</span><i class="fas fa-chevron-right" aria-hidden="true"></i>
+        </a>
+        <div class="mobile-drawer-footer">
+            <a href="./assets/docs/Resume_Syed_Ibrahim_Maaz.pdf" download="Resume_Syed_Ibrahim_Maaz.pdf" class="btn btn-midnight btn-sm">
+                <i class="fas fa-download" aria-hidden="true"></i> Download Resume
+            </a>
+            <a href="https://www.linkedin.com/in/syed-ibrahim-maaz" target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="https://github.com/syed-maaz13" target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:syedibrahim.maaz@gmail.com" class="nav-social" aria-label="Email Syed">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ==================== Main Content ==================== -->
+    <main>
+        <section class="page-hero">
+            <div class="container page-hero-inner">
+                <p class="page-hero-eyebrow">Builds &amp; Publications</p>
+                <h1>Projects &amp; Research Papers</h1>
+                <p>Award-winning hackathon software, internal AI tooling, Unity 3D experiences, and 4 peer-reviewed publications spanning privacy-preserving data mining and fuzzy graph theory.</p>
+                <div class="page-hero-actions">
+                    <a href="#projects" class="btn btn-sky">Explore Projects</a>
+                    <a href="#research" class="btn btn-outline-light">Jump to Papers (4)</a>
+                </div>
             </div>
         </section>
 
-        <section id="papers">
-            <h2>Papers</h2>
-            <p>Click the paper to see more!</p>
-            <div class="papers">
-                <ul>
-                    <li><a href="https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs223545">Defective vertex and stable connectivity of a fuzzy graph and their application to identify the chickenpox</a></li>
-                    <li><a href="https://ieeexplore.ieee.org/abstract/document/10140450">Privacy Preserving Data Mining and its Applications: A Survey of Recent Developments</a></li>
-                    <li><a href="https://ieeexplore.ieee.org/document/10058680">An Algorithmic determination for the secure dominance in a fuzzy network and its application in medical diagnosis</a></li>
-                    <li><a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=KMzqPkUAAAAJ&citation_for_view=KMzqPkUAAAAJ:9yKSN-GCB0IC">Privacy Preserving Data Mining using Transformation based Noise Addition Technique</a></li>
-                </ul>
+        <!-- Featured Projects -->
+        <section class="section section-surface" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-eyebrow">Selected Builds</p>
+                        <h2 class="section-title">Featured Projects</h2>
+                        <p class="section-subtitle">Software built across national and international hackathons, enterprise R&amp;D, and interactive 3D engineering.</p>
+                    </div>
+                </div>
+
+                <div class="filter-bar" role="toolbar" aria-label="Filter projects by type">
+                    <button type="button" class="filter-btn active" data-filter-group="work-items" data-filter-value="all" aria-pressed="true">All (6)</button>
+                    <button type="button" class="filter-btn" data-filter-group="work-items" data-filter-value="hackathon" aria-pressed="false">Hackathons</button>
+                    <button type="button" class="filter-btn" data-filter-group="work-items" data-filter-value="ai" aria-pressed="false">AI &amp; Web</button>
+                    <button type="button" class="filter-btn" data-filter-group="work-items" data-filter-value="gamedev" aria-pressed="false">Unity / 3D</button>
+                </div>
+
+                <div class="card-grid">
+                    <!-- CREW_X -->
+                    <article class="project-card reveal" id="crew-x" data-filter-item="work-items" data-category="hackathon gamedev">
+                        <div class="project-media">
+                            <img src="./assets/images/article-sih-planetarium.jpg" alt="CREW_X 3D Planetarium illustration" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="pill">SIH 2022 Winner</span>
+                                <span style="font-family: var(--font-accent); color: var(--text-light); font-size: 0.9rem;">Aug 2022</span>
+                            </div>
+                            <h3>CREW_X · 3D Planetarium Software</h3>
+                            <p>Designed and developed an interactive 3D planetary navigation and planetarium software for the Ministry of Education, Government of India — winning the Smart India Hackathon 2022 Grand Finale (₹1,00,000 prize) under Dr. Anita J.</p>
+                            <div class="chip-row">
+                                <span class="pill pill-teal">3D Visualization</span>
+                                <span class="pill pill-teal">Team Lead</span>
+                                <span class="pill pill-teal">Ministry of Education</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/Syed-maaz13/SIH" target="_blank" rel="noopener noreferrer" class="btn btn-midnight btn-sm">
+                                    <i class="fab fa-github" aria-hidden="true"></i> Source Repo
+                                </a>
+                                <a href="https://www.linkedin.com/pulse/winning-indias-biggest-hackathon-syed-ibrahim-maaz/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                    Read Story
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- SYNERG -->
+                    <article class="project-card reveal" id="synerg" data-filter-item="work-items" data-category="hackathon ai">
+                        <div class="project-media">
+                            <img src="./assets/images/project-synerg.jpg" alt="SYNERG energy savings web app illustration" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="pill">UNESCO Hackathon</span>
+                                <span style="font-family: var(--font-accent); color: var(--text-light); font-size: 0.9rem;">Nov 2022</span>
+                            </div>
+                            <h3>SYNERG · Energy Savings &amp; Rewards App</h3>
+                            <p>Built an energy savings and rewards web application at the UNESCO India-Africa Hackathon 2022 (Gautam Buddha University, Greater Noida), leading a team representing India among international participants.</p>
+                            <div class="chip-row">
+                                <span class="pill pill-teal">Web App</span>
+                                <span class="pill pill-teal">Sustainability</span>
+                                <span class="pill pill-teal">Global Event</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/Syed-maaz13/synergy.github.io" target="_blank" rel="noopener noreferrer" class="btn btn-midnight btn-sm">
+                                    <i class="fab fa-github" aria-hidden="true"></i> Source Repo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- QueryBuddy -->
+                    <article class="project-card reveal" id="querybuddy" data-filter-item="work-items" data-category="ai">
+                        <div class="project-media">
+                            <img src="./assets/images/project-querybuddy.jpg" alt="QueryBuddy LLM SQL generation tool illustration" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="pill">Internal AI Tool</span>
+                                <span style="font-family: var(--font-accent); color: var(--text-light); font-size: 0.9rem;">Blackhawk Network</span>
+                            </div>
+                            <h3>QueryBuddy · LLM SQL Assistant</h3>
+                            <p>Internal proof-of-concept tool using open-source language models and retrieval-based context to make database querying more accessible through natural-language prompts, AI-assisted SQL generation, and query optimization.</p>
+                            <div class="chip-row">
+                                <span class="pill pill-teal">Open-Source LLMs</span>
+                                <span class="pill pill-teal">RAG</span>
+                                <span class="pill pill-teal">SQL Optimization</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://medium.com/bhn-blogs/agentic-ai-and-the-magic-of-prompts-for-beginners-b1c010ca7795" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                    Related AI Article <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Virtual Chemistry Lab -->
+                    <article class="project-card reveal" data-filter-item="work-items" data-category="gamedev">
+                        <div class="project-media">
+                            <img src="./assets/images/virtual-chem-lab.jpg" alt="Virtual Chemistry Lab screenshot in Unity 3D" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="pill pill-teal">Unity Game Engine</span>
+                                <span style="font-family: var(--font-accent); color: var(--text-light); font-size: 0.9rem;">3D Simulation</span>
+                            </div>
+                            <h3>Virtual Chemistry Lab</h3>
+                            <p>An interactive virtual laboratory environment built with Unity 3D allowing users to safely explore equipment, lab benches, and experiment workflows in a simulated 3D space.</p>
+                            <div class="chip-row">
+                                <span class="pill pill-teal">Unity 3D</span>
+                                <span class="pill pill-teal">C#</span>
+                                <span class="pill pill-teal">EdTech</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/syed-maaz13" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                    <i class="fab fa-github" aria-hidden="true"></i> View GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Isle Jumper -->
+                    <article class="project-card reveal" data-filter-item="work-items" data-category="gamedev">
+                        <div class="project-media">
+                            <img src="./assets/images/hackwell.png" alt="Hackathons and shipped software highlight" loading="lazy" style="object-fit: contain; background: #0b1114; padding: 1.5rem;">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="pill pill-teal">Google Play Release</span>
+                                <span style="font-family: var(--font-accent); color: var(--text-light); font-size: 0.9rem;">2022 – 2023</span>
+                            </div>
+                            <h3>Isle Jumper · Mobile Game</h3>
+                            <p>Krayton Gaming's first shipped title — engineered physics-based game mechanics and persistent progress with PlayerPrefs in Unity 3D &amp; C#. Reached 100+ downloads with a 5-star rating on Google Play.</p>
+                            <div class="chip-row">
+                                <span class="pill pill-teal">Unity 3D</span>
+                                <span class="pill pill-teal">C#</span>
+                                <span class="pill pill-teal">5★ Play Store</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="work.html#krayton" class="btn btn-outline btn-sm">
+                                    Role Details <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Jugaad Chef (Preserved legacy repo) -->
+                    <article class="project-card reveal" data-filter-item="work-items" data-category="ai">
+                        <div class="project-media">
+                            <img src="./assets/images/iot-robot.jpg" alt="Early student engineering prototype photo" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="pill pill-teal">Open Source</span>
+                                <span style="font-family: var(--font-accent); color: var(--text-light); font-size: 0.9rem;">Personal Build</span>
+                            </div>
+                            <h3>Jugaad Chef</h3>
+                            <p>Practical web project preserved from my early engineering portfolio, focused on creative recipe discovery and everyday resourcefulness.</p>
+                            <div class="chip-row">
+                                <span class="pill pill-teal">Web Project</span>
+                                <span class="pill pill-teal">GitHub</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/Syed-maaz13/Jugaad_Chef" target="_blank" rel="noopener noreferrer" class="btn btn-midnight btn-sm">
+                                    <i class="fab fa-github" aria-hidden="true"></i> Source Repo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <form action="mailto:syedibrahim.maaz@gmail.com" method="post" enctype="text/plain">
-                <label for="name">Name:</label><br>
-                <input type="text" id="name" name="name"><br><br>
-                <label for="email">Email:</label><br>
-                <input type="email" id="email" name="email"><br><br>
-                <label for="message">Message:</label><br>
-                <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
-                <input type="submit" value="Send">
-            </form>
+        <!-- Research Publications -->
+        <section class="section" id="research">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-eyebrow">Academic Contributions</p>
+                        <h2 class="section-title">Published Research Papers (4)</h2>
+                        <p class="section-subtitle">Peer-reviewed conference and journal publications across privacy-preserving data mining, machine learning, and fuzzy graph theory.</p>
+                    </div>
+                </div>
+
+                <div class="posts-list" style="gap: 1.5rem;">
+                    <!-- Paper 1 -->
+                    <article class="paper-card reveal">
+                        <div class="paper-meta">
+                            <span class="pill">TIJER Journal</span>
+                            <span>Vol. 10, Issue 7 · July 2023</span>
+                        </div>
+                        <h3>Privacy Preserving Data Mining using Transformation based Noise Addition Technique</h3>
+                        <p>Co-authored with my team and Dr. Shashidhar V., proposing <strong>Transformative Based Noise Addition (TBNA)</strong> — combining Ward's agglomerative clustering with controlled noise addition to protect sensitive data while retaining analytical utility. Evaluated on the Pima Indians Diabetes Dataset with an SVM classifier against differential privacy and k-anonymity, achieving a <strong>5% accuracy improvement over baseline</strong>.</p>
+                        <div class="paper-note">
+                            <strong>Key Focus:</strong> Machine learning, data preprocessing, Ward's clustering, SVM evaluation, privacy–utility trade-offs.
+                        </div>
+                        <div>
+                            <a href="https://tijer.org/tijer/viewpaperforall.php?paper=TIJERA001046" target="_blank" rel="noopener noreferrer" class="btn btn-midnight btn-sm">
+                                Read on TIJER <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Paper 2 -->
+                    <article class="paper-card reveal">
+                        <div class="paper-meta">
+                            <span class="pill">IEEE ICAAIC 2023</span>
+                            <span>Peer-Reviewed Conference Paper · 2023</span>
+                        </div>
+                        <h3>Privacy Preserving Data Mining and its Applications: A Survey of Recent Developments</h3>
+                        <p>Co-authored with my team and Dr. Shashidhar V. at the 2023 International Conference on Applied Artificial Intelligence and Computing (ICAAIC). Reviewed and compared privacy-preserving data mining techniques, trade-offs, and limitations across healthcare, finance, and cybersecurity — forming the foundation for our subsequent TBNA research.</p>
+                        <div>
+                            <a href="https://ieeexplore.ieee.org/abstract/document/10140450" target="_blank" rel="noopener noreferrer" class="btn btn-midnight btn-sm">
+                                View on IEEE Xplore <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Paper 3 -->
+                    <article class="paper-card reveal">
+                        <div class="paper-meta">
+                            <span class="pill">IEEE Xplore</span>
+                            <span>Fuzzy Graph Theory · 2023</span>
+                        </div>
+                        <h3>An Algorithmic Determination for the Secure Dominance in a Fuzzy Network and its Application in Medical Diagnosis</h3>
+                        <p>Conducted under the guidance of Dr. S. Sivasankar during my undergraduate studies. Developed two algorithms using adjacency matrices to compute the dominance number and secure dominance number of a fuzzy network, modeling patient symptoms as fuzzy graphs to identify more reliable symptom sets for medical diagnosis.</p>
+                        <div>
+                            <a href="https://ieeexplore.ieee.org/document/10058680" target="_blank" rel="noopener noreferrer" class="btn btn-midnight btn-sm">
+                                View on IEEE Xplore <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Paper 4 (Preserved legacy publication) -->
+                    <article class="paper-card reveal">
+                        <div class="paper-meta">
+                            <span class="pill pill-teal">Journal of Intelligent &amp; Fuzzy Systems</span>
+                            <span>IOS Press · Fuzzy Graph Theory</span>
+                        </div>
+                        <h3>Defective Vertex and Stable Connectivity of a Fuzzy Graph and Their Application to Identify the Chickenpox</h3>
+                        <p>Explored defective vertices and stable connectivity properties within fuzzy graphs and applied these theoretical models toward identifying chickenpox symptom patterns.</p>
+                        <div>
+                            <a href="https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs223545" target="_blank" rel="noopener noreferrer" class="btn btn-midnight btn-sm">
+                                View on IOS Press <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
-    </div>
-    <footer>
-        <p>&copy; 2024 Syed Ibrahim Maaz. All rights reserved.</p>
+    </main>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h2>Syed Ibrahim Maaz</h2>
+                    <p>Software Engineer II building high-reliability payment authentication workflows, distributed cloud services, and practical AI tooling. Based in Bengaluru, India.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/syed-ibrahim-maaz" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a href="https://github.com/syed-maaz13" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                        <a href="https://medium.com/@syedibrahim.maaz" target="_blank" rel="noopener noreferrer" aria-label="Medium"><i class="fab fa-medium-m" aria-hidden="true"></i></a>
+                        <a href="mailto:syedibrahim.maaz@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h2>Navigation</h2>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="work.html">Experience &amp; Skills</a></li>
+                        <li><a href="papers.html">Projects &amp; Papers</a></li>
+                        <li><a href="education.html">Education, Talks &amp; Awards</a></li>
+                        <li><a href="./assets/docs/Resume_Syed_Ibrahim_Maaz.pdf" download="Resume_Syed_Ibrahim_Maaz.pdf">Download Resume (PDF)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contact</h2>
+                    <ul class="footer-links">
+                        <li><a href="mailto:syedibrahim.maaz@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> syedibrahim.maaz@gmail.com</a></li>
+                        <li><a href="tel:+918762033308"><i class="fas fa-phone-alt" aria-hidden="true"></i> +91 8762033308</a></li>
+                        <li><span style="color: #b4c0ca; font-family: var(--font-footer); font-size: 0.96rem;"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Bengaluru, India</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Syed Ibrahim Maaz. All rights reserved.</span>
+                <span>Built &amp; hosted on <a href="https://github.com/syed-maaz13/Syed-maaz13.github.io" target="_blank" rel="noopener noreferrer">GitHub Pages</a></span>
+            </div>
+        </div>
     </footer>
-    
-    <!--Jquery Library file-->
-    <script src="./js/Jquery3.6.0.min.js"></script>
 
-    <!--Owl Carousel js-->
-    <script src="./js/owl.carousel.min.js"></script>
+    <button type="button" class="back-to-top" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-
-    <!-----Animate on Scroll (AOS) Library--------->
-    <script src="./js/aos.js"></script>
-
-
-    <!--Custom javascript file-->
     <script src="./js/main.js"></script>
-
 </body>
 </html>
